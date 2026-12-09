@@ -1,0 +1,47 @@
+[
+  {
+    "checkpoint": "/home/ernest/Desktop/Projects/INR/Video/Single_Channel/models/ffn_20260224_233304.pt",
+    "model_name": "ffn",
+    "training_seconds": 711.825462105,
+    "mae": 0.01601169817149639,
+    "mse": 0.0006187967956066132,
+    "rmse": 0.024875626536966122,
+    "psnr": 32.08451943928664,
+    "ssim": 0.9930076599121094,
+    "mae_0X1A0A263B22CCD966": 0.01601169817149639,
+    "mse_0X1A0A263B22CCD966": 0.0006187967956066132,
+    "rmse_0X1A0A263B22CCD966": 0.024875626536966122,
+    "psnr_0X1A0A263B22CCD966": 32.08451943928664,
+    "ssim_0X1A0A263B22CCD966": 0.9930076599121094
+  },
+  {
+    "checkpoint": "/home/ernest/Desktop/Projects/INR/Video/Single_Channel/models/siren_20260224_233304.pt",
+    "model_name": "siren",
+    "training_seconds": 706.5977609269976,
+    "mae": 0.030408037826418877,
+    "mse": 0.001988001400604844,
+    "rmse": 0.044587009325641525,
+    "psnr": 27.01583313965496,
+    "ssim": 0.9769788980484009,
+    "mae_0X1A0A263B22CCD966": 0.030408037826418877,
+    "mse_0X1A0A263B22CCD966": 0.001988001400604844,
+    "rmse_0X1A0A263B22CCD966": 0.044587009325641525,
+    "psnr_0X1A0A263B22CCD966": 27.01583313965496,
+    "ssim_0X1A0A263B22CCD966": 0.9769788980484009
+  },
+  {
+    "checkpoint": "/home/ernest/Desktop/Projects/INR/Video/Single_Channel/models/wire_20260224_233304.pt",
+    "model_name": "wire",
+    "training_seconds": 746.2742781339985,
+    "mae": 0.027094794437289238,
+    "mse": 0.0018151013646274805,
+    "rmse": 0.042604006438684616,
+    "psnr": 27.410991167054767,
+    "ssim": 0.979191780090332,
+    "mae_0X1A0A263B22CCD966": 0.027094794437289238,
+    "mse_0X1A0A263B22CCD966": 0.0018151013646274805,
+    "rmse_0X1A0A263B22CCD966": 0.042604006438684616,
+    "psnr_0X1A0A263B22CCD966": 27.410991167054767,
+    "ssim_0X1A0A263B22CCD966": 0.979191780090332
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "checkpoint": "/home/ernest/Desktop/Projects/INR/2D/Single_Channel/models/ffn_20260224_233203.pt",
+    "model_name": "ffn",
+    "training_seconds": 21.168589075001364,
+    "final_loss": 0.0021772856957146098
+  },
+  {
+    "checkpoint": "/home/ernest/Desktop/Projects/INR/2D/Single_Channel/models/siren_20260224_233203.pt",
+    "model_name": "siren",
+    "training_seconds": 20.062736150997807,
+    "final_loss": 0.0010592098447627255
+  },
+  {
+    "checkpoint": "/home/ernest/Desktop/Projects/INR/2D/Single_Channel/models/wire_20260224_233203.pt",
+    "model_name": "wire",
+    "training_seconds": 22.022229644004256,
+    "final_loss": 0.0006783035279688787
+  }
+]

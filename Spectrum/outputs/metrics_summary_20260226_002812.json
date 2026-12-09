@@ -1,0 +1,47 @@
+[
+  {
+    "checkpoint": "/home/ernest/Desktop/Projects/INR/Spectrum/models/ffn_20260226_002812.pt",
+    "model_name": "ffn",
+    "training_seconds": 1.0291487630020129,
+    "mae": 0.027350079268217087,
+    "mse": 0.0014298296300694346,
+    "rmse": 0.03781308807898972,
+    "psnr": 28.44715707380181,
+    "ssim": 0.9872680902481079,
+    "mae_intensity": 0.027350079268217087,
+    "mse_intensity": 0.0014298296300694346,
+    "rmse_intensity": 0.03781308807898972,
+    "psnr_intensity": 28.44715707380181,
+    "ssim_intensity": 0.9872680902481079
+  },
+  {
+    "checkpoint": "/home/ernest/Desktop/Projects/INR/Spectrum/models/siren_20260226_002812.pt",
+    "model_name": "siren",
+    "training_seconds": 1.040312700002687,
+    "mae": 0.02793932892382145,
+    "mse": 0.0013921598438173532,
+    "rmse": 0.03731165828286587,
+    "psnr": 28.563108974104942,
+    "ssim": 0.988180935382843,
+    "mae_intensity": 0.02793932892382145,
+    "mse_intensity": 0.0013921598438173532,
+    "rmse_intensity": 0.03731165828286587,
+    "psnr_intensity": 28.563108974104942,
+    "ssim_intensity": 0.988180935382843
+  },
+  {
+    "checkpoint": "/home/ernest/Desktop/Projects/INR/Spectrum/models/wire_20260226_002812.pt",
+    "model_name": "wire",
+    "training_seconds": 1.1790901229978772,
+    "mae": 0.008889877237379551,
+    "mse": 0.00026771140983328223,
+    "rmse": 0.01636188894453456,
+    "psnr": 35.723331188316074,
+    "ssim": 0.9976065754890442,
+    "mae_intensity": 0.008889877237379551,
+    "mse_intensity": 0.00026771140983328223,
+    "rmse_intensity": 0.01636188894453456,
+    "psnr_intensity": 35.723331188316074,
+    "ssim_intensity": 0.9976065754890442
+  }
+]

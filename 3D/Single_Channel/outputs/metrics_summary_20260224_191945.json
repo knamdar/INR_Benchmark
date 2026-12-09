@@ -1,0 +1,47 @@
+[
+  {
+    "checkpoint": "/home/ernest/Desktop/Projects/INR/3D/Single_Channel/models/ffn_20260224_191945.pt",
+    "model_name": "ffn",
+    "training_seconds": 4237.615422250998,
+    "mae": 0.0038412457797676325,
+    "mse": 5.049979154136963e-05,
+    "rmse": 0.007106320534662761,
+    "psnr": 42.96710414606481,
+    "ssim": 0.9983627200126648,
+    "mae_BraTS-PED-00001-000-t2f.nii": 0.0038412457797676325,
+    "mse_BraTS-PED-00001-000-t2f.nii": 5.049979154136963e-05,
+    "rmse_BraTS-PED-00001-000-t2f.nii": 0.007106320534662761,
+    "psnr_BraTS-PED-00001-000-t2f.nii": 42.96710414606481,
+    "ssim_BraTS-PED-00001-000-t2f.nii": 0.9983627200126648
+  },
+  {
+    "checkpoint": "/home/ernest/Desktop/Projects/INR/3D/Single_Channel/models/siren_20260224_191945.pt",
+    "model_name": "siren",
+    "training_seconds": 4022.378091196999,
+    "mae": 0.006742210127413273,
+    "mse": 0.00013497793406713754,
+    "rmse": 0.01161800043325604,
+    "psnr": 38.69737223328342,
+    "ssim": 0.995618462562561,
+    "mae_BraTS-PED-00001-000-t2f.nii": 0.006742210127413273,
+    "mse_BraTS-PED-00001-000-t2f.nii": 0.00013497793406713754,
+    "rmse_BraTS-PED-00001-000-t2f.nii": 0.01161800043325604,
+    "psnr_BraTS-PED-00001-000-t2f.nii": 38.69737223328342,
+    "ssim_BraTS-PED-00001-000-t2f.nii": 0.995618462562561
+  },
+  {
+    "checkpoint": "/home/ernest/Desktop/Projects/INR/3D/Single_Channel/models/wire_20260224_191945.pt",
+    "model_name": "wire",
+    "training_seconds": 4215.476874055999,
+    "mae": 0.005895831622183323,
+    "mse": 0.0001244513114215806,
+    "rmse": 0.011155774801490957,
+    "psnr": 39.05000522597734,
+    "ssim": 0.9959482550621033,
+    "mae_BraTS-PED-00001-000-t2f.nii": 0.005895831622183323,
+    "mse_BraTS-PED-00001-000-t2f.nii": 0.0001244513114215806,
+    "rmse_BraTS-PED-00001-000-t2f.nii": 0.011155774801490957,
+    "psnr_BraTS-PED-00001-000-t2f.nii": 39.05000522597734,
+    "ssim_BraTS-PED-00001-000-t2f.nii": 0.9959482550621033
+  }
+]
