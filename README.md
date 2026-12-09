@@ -24,7 +24,6 @@ INR-BenchMed provides code and example data for developing and evaluating implic
 | `Preprocessing/` | Data preprocessing utilities |
 | `results/` | Exported comparison images and metric plots |
 | `num_results/` | Consolidated numerical results |
-| `scripts/` | README figure generation |
 
 Experiment directories include the available `code/`, `data/`, `models/`, `outputs/`, and `reconstructed_images/` folders. The release preserves the supplied checkpoints, tuning databases, example data, reconstructions, and numerical results. Python bytecode caches are excluded.
 
@@ -66,12 +65,6 @@ Equivalent comparison scripts are provided in `2D/Multi_Channel`, `3D/Single_Cha
 The original `test_*.py` and `test_run.sh` files are research diagnostics. Some retain paths and environment activation commands from the development machine and require adjustment before use elsewhere. Use `run_compare_models.sh` as the primary entry point.
 
 ## Figures and results
-
-Regenerate the README comparison from the existing exported images:
-
-```bash
-python scripts/make_readme_figure.py
-```
 
 The exported comparison images and archived metric plots are included in `results/`.
 
