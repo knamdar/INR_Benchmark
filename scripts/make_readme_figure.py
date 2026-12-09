@@ -4,6 +4,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import matplotlib.image as mpimg
+import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 ROWS = [(mod, channel) for mod in ('2D', '3D', 'Video')
@@ -19,6 +20,8 @@ def main():
         for col, (key, title) in enumerate(COLUMNS):
             ax = axes[row, col]
             img = mpimg.imread(ROOT / 'results' / f'{mod}_{channel}_{key}.png')
+            if mod == '3D':
+                img = np.rot90(img, k=-1)  # 90 degrees clockwise, preserving pixel values.
             ax.imshow(img, cmap='gray', vmin=0, vmax=1, interpolation='nearest')
             ax.set_xticks([])
             ax.set_yticks([])

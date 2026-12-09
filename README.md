@@ -10,7 +10,7 @@ INR-BenchMed provides code and example data for developing and evaluating implic
 
 ![Reference images and FFN, SIREN, and WIRE reconstructions across imaging modalities](results/readme_comparison.png)
 
-**Qualitative comparison.** Each row shows one modality and channel configuration. Columns, from left to right: **Reference, FFN, SIREN, WIRE**. The 3D examples are slices and video examples are frames, as exported in `results/`. Images are displayed from the supplied exports without additional intensity normalization. Spectral and tabular results are available in their respective directories; they are not represented in this image grid.
+**Qualitative comparison.** Each row shows one modality and channel configuration. Columns, from left to right: **Reference, FFN, SIREN, WIRE**. The 3D examples are slices and video examples are frames, as exported in `results/`. The 3D rows are rotated 90° clockwise for display. Images are displayed from the supplied exports without additional intensity normalization. Spectral and tabular results are available in their respective directories; they are not represented in this image grid.
 
 ## Repository contents
 
